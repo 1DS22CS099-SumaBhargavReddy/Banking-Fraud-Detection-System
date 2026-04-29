@@ -27,7 +27,7 @@ import {
   Bar
 } from 'recharts';
 
-const API_BASE = 'http://localhost:8002/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8002/api';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState('dashboard');
