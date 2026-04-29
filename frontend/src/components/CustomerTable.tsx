@@ -17,14 +17,12 @@ interface CustomerTableProps {
   customers: Customer[];
   onPageChange?: (page: number) => void;
   currentPage?: number;
-  pageSize?: number;
 }
 
 const CustomerTable: React.FC<CustomerTableProps> = ({ 
   customers, 
   onPageChange,
-  currentPage = 1,
-  pageSize = 20
+  currentPage = 1
 }) => {
   return (
     <div className="glass-card" style={{ padding: '24px', overflow: 'hidden' }}>

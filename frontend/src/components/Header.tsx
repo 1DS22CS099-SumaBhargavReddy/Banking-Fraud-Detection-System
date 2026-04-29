@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bell, Search, Shield, Eye, EyeOff } from 'lucide-react';
+import { Bell, Search, Eye, EyeOff } from 'lucide-react';
 
 interface HeaderProps {
   maskPII: boolean;

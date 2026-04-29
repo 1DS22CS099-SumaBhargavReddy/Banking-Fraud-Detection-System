@@ -6,7 +6,6 @@ import TransactionTable from './components/TransactionTable';
 import SimulationPanel from './components/SimulationPanel';
 import CustomerTable from './components/CustomerTable';
 import { 
-  Users, 
   CreditCard, 
   ShieldAlert, 
   TrendingUp,
@@ -22,9 +21,7 @@ import {
   YAxis, 
   CartesianGrid, 
   Tooltip, 
-  ResponsiveContainer,
-  BarChart,
-  Bar
+  ResponsiveContainer
 } from 'recharts';
 
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8002/api';
@@ -198,7 +195,6 @@ const App: React.FC = () => {
                 maskPII={maskPII} 
                 onPageChange={(p) => setPageTrans(p)}
                 currentPage={pageTrans}
-                pageSize={pageSize}
                />
             </div>
           )}
@@ -211,7 +207,6 @@ const App: React.FC = () => {
                 maskPII={maskPII} 
                 onPageChange={(p) => setPageAlerts(p)}
                 currentPage={pageAlerts}
-                pageSize={pageSize}
                />
             </div>
           )}
@@ -226,7 +221,6 @@ const App: React.FC = () => {
                 customers={customers} 
                 onPageChange={(p) => setPageCust(p)}
                 currentPage={pageCust}
-                pageSize={10}
                />
             </div>
           )}

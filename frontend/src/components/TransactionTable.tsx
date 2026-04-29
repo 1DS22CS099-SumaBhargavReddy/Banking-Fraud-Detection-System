@@ -17,7 +17,6 @@ interface TransactionTableProps {
   onViewAll?: () => void;
   onPageChange?: (page: number) => void;
   currentPage?: number;
-  pageSize?: number;
   totalItems?: number;
 }
 
@@ -26,8 +25,7 @@ const TransactionTable: React.FC<TransactionTableProps> = ({
   maskPII, 
   onViewAll, 
   onPageChange,
-  currentPage = 1,
-  pageSize = 20
+  currentPage = 1
 }) => {
   const maskCC = (cc: string) => {
     if (!cc) return "N/A";
